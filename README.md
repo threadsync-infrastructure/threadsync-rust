@@ -8,11 +8,17 @@ Official Rust SDK for the [ThreadSync](https://www.threadsync.io) enterprise dat
 
 ## Installation
 
-Add to your `Cargo.toml`:
+> **Preview**: SDKs are in preview and installed from GitHub. Crates.io packages will be available at GA.
+
+```bash
+cargo add threadsync --git https://github.com/threadsync-infrastructure/threadsync-rust
+```
+
+Or add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-threadsync = "0.1.0"
+threadsync = { git = "https://github.com/threadsync-infrastructure/threadsync-rust" }
 tokio = { version = "1", features = ["full"] }
 ```
 
